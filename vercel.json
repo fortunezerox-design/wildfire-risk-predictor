@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{reports/*.png,data/fire_points_2023.csv,src/collect_data.py,src/eda.py,*.md}"
+    }
+  }
+}
