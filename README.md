@@ -2,7 +2,7 @@
 
 A complete scikit-learn machine learning pipeline that predicts whether a wildfire is likely at a place on a given day, from the weather and Fire Weather Index (FWI) values. It works for any location in the world, with live weather in the web app.
 
-**Live app:** _add your Vercel link here_
+**Live app:** [(https://wildfire-risk-predictor-ten.vercel.app)]
 
 ## Problem
 Wildfires spread fast, and early warning saves forests, property and lives. Given a place's recent weather, can we predict whether a fire is likely there today?

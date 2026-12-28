@@ -144,8 +144,8 @@ async function runPrediction() {
 function movePin(lat, lon) {
   if (!window.L) return;                    // map library didn't load (offline)
   if (!map) {
-    map = L.map("map", { zoomControl: true, attributionControl: false }).setView([lat, lon], 5);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png").addTo(map);
+    map = L.map("map", { zoomControl: true, attributionControl: true }).setView([lat, lon], 5);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap contributors" }).addTo(map);
     pin = L.circleMarker([lat, lon], { radius: 9, color: "#C2410C", fillColor: "#C2410C", fillOpacity: 0.85 }).addTo(map);
   }
   pin.setLatLng([lat, lon]);
@@ -235,8 +235,8 @@ async function drawWorld() {
   if (worldDrawn || !window.L) return;
   worldDrawn = true;
   const pts = await getJSON("/api/samples");
-  const world = L.map("world", { attributionControl: false, worldCopyJump: true }).setView([15, 10], 2);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png").addTo(world);
+  const world = L.map("world", { attributionControl: true, worldCopyJump: true }).setView([15, 10], 2);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap contributors" }).addTo(world);
   for (const [lat, lon, fire] of pts) {
     const c = fire ? "#C2410C" : "#4D7C0F";
     L.circleMarker([lat, lon], { radius: 2.5, color: c, fillColor: c, fillOpacity: 0.7, weight: 0 }).addTo(world);
