@@ -81,8 +81,3 @@ _Paste the numbers from `reports/metrics.json` here after training._
 - No-fire days are assumed to have no fire at that exact spot (very likely, but not checked day by day).
 - MODIS sees fires from space at about 1 km resolution, so very small fires are missed.
 
-## Team
-- Member 1: repo setup, README, data collection
-- Member 2: data cleaning and EDA
-- Member 3: pipeline, hyperparameter search, evaluation
-- Member 4: Flask web app, dashboard and Vercel deployment
