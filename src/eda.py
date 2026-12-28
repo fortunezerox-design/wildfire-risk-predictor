@@ -73,6 +73,17 @@ def main():
     plt.savefig(REPORTS / "fire_rate_by_zone.png")
     plt.close()
 
+    # 6. Samples per month, because the month is one of the model's features
+    per_month = df.groupby(["Month", TARGET]).size().unstack(fill_value=0)
+    per_month.columns = ["no fire", "fire"]
+    per_month.plot(kind="bar", color=["#5cb85c", "#d9534f"], title="Samples per month (2023)")
+    plt.ylabel("Number of samples")
+    plt.xticks(rotation=0)
+    plt.ylim(0, 125)   # leaves room for the legend
+    plt.tight_layout()
+    plt.savefig(REPORTS / "samples_per_month.png")
+    plt.close()
+
     print(f"Charts saved in {REPORTS}")
 
 
