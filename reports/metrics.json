@@ -1,0 +1,52 @@
+{
+  "best_model": "KNeighborsClassifier",
+  "best_params": {
+    "model__n_neighbors": 21,
+    "model__weights": "distance"
+  },
+  "cv_f1": 0.7244,
+  "test_accuracy": 0.68,
+  "test_precision": 0.6417,
+  "test_recall": 0.815,
+  "test_f1": 0.7181,
+  "test_roc_auc": 0.7114,
+  "weather_only_test_accuracy": 0.6375,
+  "accuracy_by_continent": {
+    "Africa": {
+      "n": 109,
+      "accuracy": 0.6697
+    },
+    "Asia": {
+      "n": 85,
+      "accuracy": 0.6824
+    },
+    "North America": {
+      "n": 70,
+      "accuracy": 0.6143
+    },
+    "South America": {
+      "n": 67,
+      "accuracy": 0.7313
+    },
+    "Oceania": {
+      "n": 37,
+      "accuracy": 0.7027
+    },
+    "Europe": {
+      "n": 32,
+      "accuracy": 0.7188
+    }
+  },
+  "confusion_matrix": [
+    [
+      109,
+      91
+    ],
+    [
+      37,
+      163
+    ]
+  ],
+  "n_train": 1600,
+  "n_test": 400
+}
