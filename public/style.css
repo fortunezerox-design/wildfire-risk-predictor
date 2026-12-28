@@ -105,3 +105,13 @@ footer { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 0.8re
   main { padding: 1.4rem; } .row.two, .row.split, .row.four, .row.five { grid-template-columns: 1fr 1fr; }
 }
 .panel > .card { margin-bottom: 1rem; }
+
+/* phones: stack the wide rows and let the confusion matrix shrink */
+@media (max-width: 600px) {
+  main { width: 100%; }
+  .row.two, .row.split { grid-template-columns: 1fr; }
+  .mast { flex-wrap: wrap; gap: 0.8rem; }
+  .mast .right { text-align: left; }
+  .cm { grid-template-columns: 1fr 1fr 1fr; }
+  .cm div { padding: 0.6rem 0.3rem; }
+}
